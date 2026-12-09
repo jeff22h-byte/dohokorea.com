@@ -1,0 +1,345 @@
+<svg viewBox="0 0 580 320" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg07" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0a1628"/><stop offset="100%" stop-color="#0d1f38"/>
+  </linearGradient>
+  <linearGradient id="bench07" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#1e3a50"/><stop offset="100%" stop-color="#0f2035"/>
+  </linearGradient>
+  <linearGradient id="device07" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#1e3a52"/><stop offset="100%" stop-color="#0f2035"/>
+  </linearGradient>
+  <linearGradient id="screen07" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#060e18"/><stop offset="100%" stop-color="#040c14"/>
+  </linearGradient>
+  <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#2a4050"/><stop offset="100%" stop-color="#1e3040"/>
+  </linearGradient>
+  <linearGradient id="steam_g" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2a5060"/><stop offset="100%" stop-color="#1a3a48"/>
+  </linearGradient>
+  <linearGradient id="tub_g" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#1a3a5a"/><stop offset="100%" stop-color="#0d2030"/>
+  </linearGradient>
+  <filter id="g07"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="g07b"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="g07c"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+
+<!-- Background -->
+<rect width="580" height="320" fill="url(#bg07)"/>
+
+<!-- Lab tile wall -->
+<rect x="0" y="0" width="580" height="170" fill="#0c1d32"/>
+<line x1="0" y1="57" x2="580" y2="57" stroke="#162840" stroke-width="0.8"/>
+<line x1="0" y1="114" x2="580" y2="114" stroke="#162840" stroke-width="0.8"/>
+<line x1="0" y1="170" x2="580" y2="170" stroke="#162840" stroke-width="0.8"/>
+<line x1="72"  y1="0" x2="72"  y2="170" stroke="#162840" stroke-width="0.6"/>
+<line x1="144" y1="0" x2="144" y2="170" stroke="#162840" stroke-width="0.6"/>
+<line x1="216" y1="0" x2="216" y2="170" stroke="#162840" stroke-width="0.6"/>
+<line x1="288" y1="0" x2="288" y2="170" stroke="#162840" stroke-width="0.6"/>
+<line x1="360" y1="0" x2="360" y2="170" stroke="#162840" stroke-width="0.6"/>
+<line x1="432" y1="0" x2="432" y2="170" stroke="#162840" stroke-width="0.6"/>
+<line x1="504" y1="0" x2="504" y2="170" stroke="#162840" stroke-width="0.6"/>
+
+<!-- DIVIDER LINE between two zones -->
+<line x1="290" y1="0" x2="290" y2="320" stroke="#2a4a60" stroke-width="2" stroke-dasharray="6,4"/>
+<rect x="256" y="148" width="68" height="18" fill="#0d1f35" rx="9" stroke="#2a4a60" stroke-width="1.5"/>
+<text x="290" y="161" fill="#3a6a80" font-size="5.5" text-anchor="middle" font-weight="bold" letter-spacing="0.5">QC DIVISION</text>
+
+<!-- ============================================================ -->
+<!-- LEFT ZONE: 물성테스트 · Physical Property Tests              -->
+<!-- ============================================================ -->
+
+<!-- Zone header -->
+<rect x="8" y="6" width="272" height="24" fill="rgba(61,189,180,0.08)" rx="4" stroke="rgba(61,189,180,0.25)" stroke-width="1"/>
+<text x="144" y="17" fill="#4adbc8" font-size="7.5" text-anchor="middle" font-weight="bold" letter-spacing="0.5">① 물성테스트</text>
+<text x="144" y="26" fill="rgba(255,255,255,0.35)" font-size="5" text-anchor="middle">Physical Property Testing · Paste Preparation</text>
+
+<!-- Lab bench left zone -->
+<rect x="0" y="168" width="288" height="22" fill="url(#bench07)" stroke="#2a4a60" stroke-width="1"/>
+<rect x="0" y="188" width="288" height="132" fill="#0c1828"/>
+
+<!-- ── PASTE PREP BEAKER (leftmost) ── -->
+<!-- Beaker stand -->
+<rect x="14" y="138" width="4" height="32" fill="#2a4050" rx="1"/>
+<rect x="10" y="168" width="12" height="4" fill="#2a4050" rx="1"/>
+<!-- Beaker -->
+<path d="M22,108 L22,160 Q22,166 28,166 L46,166 Q52,166 52,160 L52,108 Z" fill="rgba(80,160,200,0.12)" stroke="#3a7088" stroke-width="1.5"/>
+<rect x="22" y="108" width="30" height="4" fill="#2a5060" rx="1"/>
+<!-- Paste inside beaker (viscous, cream colored) -->
+<path d="M23,145 Q37,140 51,145 L51,160 Q51,165 46,165 L28,165 Q23,165 23,160 Z" fill="rgba(200,175,110,0.4)"/>
+<!-- Magnetic stir bar -->
+<ellipse cx="37" cy="162" rx="8" ry="3" fill="rgba(255,255,255,0.15)"/>
+<!-- Stir plate under beaker -->
+<rect x="18" y="163" width="38" height="8" fill="#1a3050" rx="2" stroke="#2a4560" stroke-width="1"/>
+<circle cx="37" cy="167" r="4" fill="#0a1628" stroke="#4adbc8" stroke-width="1" opacity="0.7"/>
+<!-- Label -->
+<text x="37" y="104" fill="rgba(255,255,255,0.45)" font-size="5.5" text-anchor="middle">PASTE</text>
+<text x="37" y="111" fill="rgba(255,255,255,0.3)" font-size="4.5" text-anchor="middle">PREP</text>
+
+<!-- ── VISCOMETER ── -->
+<rect x="70" y="105" width="58" height="65" fill="url(#device07)" rx="5" stroke="#2a4560" stroke-width="1.5"/>
+<rect x="74" y="109" width="50" height="28" fill="url(#screen07)" rx="2" stroke="#1a3050" stroke-width="1"/>
+<!-- Viscosity graph -->
+<polyline points="78,132 86,127 94,123 102,120 110,124 118,119 124,116" stroke="#4adbc8" stroke-width="1.5" fill="none" filter="url(#g07b)"/>
+<text x="99" y="117" fill="#4adbc8" font-size="6.5" text-anchor="middle" font-weight="bold" filter="url(#g07)">1,250 mPa·s</text>
+<!-- Spindle probe down -->
+<rect x="96" y="170" width="3" height="18" fill="#8aaabb" rx="1"/>
+<ellipse cx="97" cy="190" rx="7" ry="3" fill="#6a8a9a" opacity="0.7"/>
+<!-- Sample beaker under probe -->
+<rect x="82" y="165" width="30" height="22" fill="rgba(200,175,110,0.25)" rx="2" stroke="#3a6070" stroke-width="1"/>
+<!-- Buttons row -->
+<circle cx="80"  cy="146" r="3" fill="#22c55e" opacity="0.8"/>
+<circle cx="90"  cy="146" r="3" fill="#f59e0b" opacity="0.7"/>
+<circle cx="100" cy="146" r="3" fill="#4adbc8" opacity="0.6"/>
+<rect x="108" y="143" width="14" height="6" fill="#0a1628" rx="1" stroke="#2a4560" stroke-width="1"/>
+<text x="76" y="100" fill="#4adbc8" font-size="6" text-anchor="middle" font-weight="bold">VISCOMETER</text>
+<text x="76" y="107" fill="rgba(255,255,255,0.3)" font-size="4.5" text-anchor="middle">점도</text>
+
+<!-- ── pH METER ── -->
+<rect x="138" y="108" width="55" height="60" fill="url(#device07)" rx="5" stroke="#2a4560" stroke-width="1.5"/>
+<rect x="142" y="112" width="47" height="24" fill="url(#screen07)" rx="2" stroke="#1a3050" stroke-width="1"/>
+<text x="165" y="127" fill="#4adbc8" font-size="13" text-anchor="middle" font-weight="bold" filter="url(#g07)">7.8</text>
+<text x="165" y="134" fill="rgba(255,255,255,0.35)" font-size="4.5" text-anchor="middle">pH VALUE</text>
+<!-- pH scale strip -->
+<rect x="142" y="137" width="47" height="5" fill="#0a1628" rx="1"/>
+<rect x="142" y="137" width="7"  height="5" fill="#ef4444" opacity="0.8"/>
+<rect x="149" y="137" width="7"  height="5" fill="#f59e0b" opacity="0.8"/>
+<rect x="156" y="137" width="7"  height="5" fill="#eab308" opacity="0.8"/>
+<rect x="163" y="137" width="7"  height="5" fill="#22c55e" opacity="0.9" rx="0"/>
+<rect x="170" y="137" width="7"  height="5" fill="#3b82f6" opacity="0.8"/>
+<rect x="177" y="137" width="12" height="5" fill="#6366f1" opacity="0.8" rx="1"/>
+<polygon points="165,137 160,132 170,132" fill="white" opacity="0.75"/>
+<!-- Electrode -->
+<rect x="161" y="162" width="7" height="26" fill="#6a8898" rx="3"/>
+<line x1="165" y1="185" x2="165" y2="192" stroke="#5a7888" stroke-width="2.5"/>
+<rect x="151" y="162" width="28" height="22" fill="rgba(200,175,110,0.25)" rx="2" stroke="#3a6070" stroke-width="1"/>
+<circle cx="150" cy="152" r="3" fill="#22c55e" opacity="0.8"/>
+<circle cx="158" cy="152" r="3" fill="#f59e0b" opacity="0.7"/>
+<text x="158" y="103" fill="#4adbc8" font-size="6" text-anchor="middle" font-weight="bold">pH METER</text>
+<text x="158" y="110" fill="rgba(255,255,255,0.3)" font-size="4.5" text-anchor="middle">pH / 밀도</text>
+
+<!-- ── RHEOMETER (right of pH) ── -->
+<rect x="204" y="100" width="72" height="70" fill="url(#device07)" rx="5" stroke="#2a4560" stroke-width="1.5"/>
+<rect x="208" y="104" width="64" height="30" fill="url(#screen07)" rx="2" stroke="#1a3050" stroke-width="1"/>
+<!-- Rheology flow curve -->
+<polyline points="212,128 220,124 230,118 242,114 254,118 262,115 272,112" stroke="#f59e0b" stroke-width="1.5" fill="none" filter="url(#g07b)"/>
+<polyline points="212,130 222,127 234,123 244,120 256,122 266,119 272,117" stroke="#4adbc8" stroke-width="1" fill="none" opacity="0.5"/>
+<text x="240" y="111" fill="#f59e0b" font-size="5.5" text-anchor="middle" font-weight="bold" filter="url(#g07b)">RHEOLOGY</text>
+<!-- Cone plate spindle -->
+<polygon points="232,167 248,167 242,190 238,190" fill="#3a6070" stroke="#4a7080" stroke-width="1"/>
+<rect x="237" y="152" width="6" height="17" fill="#5a7888" rx="1.5"/>
+<ellipse cx="240" cy="192" rx="14" ry="4" fill="rgba(200,175,110,0.25)" stroke="#3a6070" stroke-width="1"/>
+<!-- Drive head -->
+<rect x="228" y="143" width="24" height="12" fill="#1a3a50" rx="3" stroke="#2a4a60" stroke-width="1.5"/>
+<circle cx="240" cy="149" r="4" fill="#0a1628" stroke="#4adbc8" stroke-width="1.2"/>
+<!-- Buttons -->
+<circle cx="213" cy="144" r="3" fill="#22c55e" opacity="0.8"/>
+<circle cx="222" cy="144" r="3" fill="#4adbc8" opacity="0.7"/>
+<circle cx="231" cy="144" r="3" fill="#f59e0b" opacity="0.7"/>
+<rect x="252" y="141" width="18" height="6" fill="#0a1628" rx="1" stroke="#2a4560" stroke-width="1"/>
+<text x="237" y="95" fill="#4adbc8" font-size="6" text-anchor="middle" font-weight="bold">RHEOMETER</text>
+<text x="237" y="102" fill="rgba(255,255,255,0.3)" font-size="4.5" text-anchor="middle">유변학</text>
+
+<!-- QC Result panel (left zone) -->
+<rect x="8" y="200" width="270" height="90" fill="#0a1628" rx="5" stroke="#1e3a50" stroke-width="1.5"/>
+<text x="143" y="215" fill="#4adbc8" font-size="7" text-anchor="middle" font-weight="bold" filter="url(#g07)">물성 TEST RESULT</text>
+<line x1="14" y1="220" x2="272" y2="220" stroke="#1e3a50" stroke-width="1"/>
+<!-- Result rows -->
+<text x="20" y="232" fill="#22c55e" font-size="6.5">✓  Viscosity</text>
+<text x="140" y="232" fill="#4adbc8" font-size="6.5" font-weight="bold">1,250 mPa·s</text>
+<text x="220" y="232" fill="#22c55e" font-size="6">PASS</text>
+<text x="20" y="244" fill="#22c55e" font-size="6.5">✓  pH</text>
+<text x="140" y="244" fill="#4adbc8" font-size="6.5" font-weight="bold">7.8 ± 0.3</text>
+<text x="220" y="244" fill="#22c55e" font-size="6">PASS</text>
+<text x="20" y="256" fill="#22c55e" font-size="6.5">✓  Density</text>
+<text x="140" y="256" fill="#4adbc8" font-size="6.5" font-weight="bold">0.847 g/cm³</text>
+<text x="220" y="256" fill="#22c55e" font-size="6">PASS</text>
+<text x="20" y="268" fill="#22c55e" font-size="6.5">✓  Rheology</text>
+<text x="140" y="268" fill="#4adbc8" font-size="6.5" font-weight="bold">Shear-thin. OK</text>
+<text x="220" y="268" fill="#22c55e" font-size="6">PASS</text>
+<!-- Progress bar -->
+<rect x="14" y="276" width="258" height="7" fill="#0f2035" rx="3"/>
+<rect x="14" y="276" width="258" height="7" fill="#22c55e" rx="3" opacity="0.7"/>
+<text x="143" y="282" fill="#0a1628" font-size="4.5" text-anchor="middle" font-weight="bold">ALL PASS</text>
+
+<!-- ============================================================ -->
+<!-- RIGHT ZONE: 날염테스트 · Print Testing                       -->
+<!-- ============================================================ -->
+
+<!-- Zone header -->
+<rect x="300" y="6" width="272" height="24" fill="rgba(200,150,62,0.1)" rx="4" stroke="rgba(200,150,62,0.3)" stroke-width="1"/>
+<text x="436" y="17" fill="#f0b848" font-size="7.5" text-anchor="middle" font-weight="bold" letter-spacing="0.5">② 날염테스트</text>
+<text x="436" y="26" fill="rgba(255,255,255,0.35)" font-size="5" text-anchor="middle">Print Testing · Paste → Print → Steam → Wash → Stenter</text>
+
+<!-- Lab bench right zone -->
+<rect x="292" y="168" width="288" height="22" fill="url(#bench07)" stroke="#2a4a60" stroke-width="1"/>
+<rect x="292" y="188" width="288" height="132" fill="#0c1828"/>
+
+<!-- ── PASTE BOWL + HAND PRINT DIE ── -->
+<!-- Print paste bowl -->
+<ellipse cx="330" cy="165" rx="22" ry="6" fill="rgba(150,80,30,0.3)" stroke="#5a3a18" stroke-width="1.5"/>
+<rect x="309" y="150" width="42" height="17" fill="rgba(120,60,20,0.35)" rx="2" stroke="#5a3a18" stroke-width="1.5"/>
+<ellipse cx="330" cy="150" rx="21" ry="5" fill="rgba(160,90,30,0.4)"/>
+<!-- Paste label -->
+<text x="330" y="143" fill="rgba(255,200,100,0.7)" font-size="5.5" text-anchor="middle">염료+호</text>
+<text x="330" y="136" fill="rgba(255,255,255,0.35)" font-size="5" text-anchor="middle">PRINT PASTE</text>
+
+<!-- HAND PRINT TABLE + SQUEEGEE -->
+<rect x="300" y="108" width="60" height="40" fill="#162840" rx="3" stroke="#2a4060" stroke-width="1.5"/>
+<!-- Fabric on table -->
+<rect x="303" y="111" width="54" height="34" fill="url(#fabric)" rx="2"/>
+<!-- Fabric weave hint -->
+<line x1="310" y1="111" x2="310" y2="145" stroke="#243850" stroke-width="0.8"/>
+<line x1="320" y1="111" x2="320" y2="145" stroke="#243850" stroke-width="0.8"/>
+<line x1="330" y1="111" x2="330" y2="145" stroke="#243850" stroke-width="0.8"/>
+<line x1="340" y1="111" x2="340" y2="145" stroke="#243850" stroke-width="0.8"/>
+<line x1="350" y1="111" x2="350" y2="145" stroke="#243850" stroke-width="0.8"/>
+<line x1="303" y1="120" x2="357" y2="120" stroke="#243850" stroke-width="0.8"/>
+<line x1="303" y1="130" x2="357" y2="130" stroke="#243850" stroke-width="0.8"/>
+<line x1="303" y1="140" x2="357" y2="140" stroke="#243850" stroke-width="0.8"/>
+<!-- Printed stripe result on fabric -->
+<rect x="305" y="115" width="50" height="12" fill="rgba(200,150,40,0.55)" rx="1"/>
+<rect x="305" y="132" width="50" height="8"  fill="rgba(200,150,40,0.35)" rx="1"/>
+<!-- Squeegee (hand print die handle) -->
+<rect x="296" y="105" width="8" height="42" fill="#6a4820" rx="2" stroke="#4a3010" stroke-width="1"/>
+<rect x="296" y="118" width="8" height="16" fill="#c84a10" rx="1" opacity="0.8"/>
+<!-- Screen frame on top -->
+<rect x="298" y="103" width="64" height="8" fill="#3a5060" rx="2" stroke="#4a6070" stroke-width="1.2"/>
+<!-- Arrow: paste → print -->
+<path d="M353,158 Q360,150 355,148" stroke="#f0b848" stroke-width="1.5" fill="none" stroke-dasharray="3,2" opacity="0.7"/>
+<text x="303" y="100" fill="rgba(255,200,100,0.7)" font-size="5.5" text-anchor="middle" font-weight="bold">핸드날염다이</text>
+<text x="303" y="93" fill="rgba(255,255,255,0.3)" font-size="4.5" text-anchor="middle">Hand Print Die</text>
+
+<!-- ── STEAMER ── -->
+<rect x="374" y="98" width="58" height="72" fill="url(#steam_g)" rx="5" stroke="#2a5060" stroke-width="2"/>
+<!-- Steamer door window -->
+<rect x="378" y="102" width="50" height="35" fill="#0a1820" rx="3" stroke="#1e3848" stroke-width="1.5"/>
+<rect x="381" y="105" width="44" height="29" fill="#0a1620" rx="2"/>
+<!-- Fabric inside steamer -->
+<rect x="384" y="108" width="38" height="22" fill="rgba(200,150,40,0.3)" rx="1"/>
+<line x1="384" y1="114" x2="422" y2="114" stroke="rgba(200,150,40,0.5)" stroke-width="1"/>
+<line x1="384" y1="120" x2="422" y2="120" stroke="rgba(200,150,40,0.5)" stroke-width="1"/>
+<!-- Steam wisps -->
+<path d="M392,105 Q388,96 392,88" stroke="rgba(200,220,240,0.5)" stroke-width="1.5" fill="none"/>
+<path d="M400,104 Q404,93 400,85" stroke="rgba(200,220,240,0.4)" stroke-width="1.5" fill="none"/>
+<path d="M410,105 Q413,94 410,87" stroke="rgba(200,220,240,0.35)" stroke-width="1.5" fill="none"/>
+<!-- Temperature display -->
+<rect x="378" y="140" width="50" height="14" fill="#0a1628" rx="2" stroke="#1a3848" stroke-width="1"/>
+<text x="403" y="150" fill="#f59e0b" font-size="7" text-anchor="middle" font-weight="bold" filter="url(#g07b)">102°C</text>
+<!-- Control buttons -->
+<circle cx="383" cy="163" r="4" fill="#22c55e" opacity="0.9" filter="url(#g07b)"/>
+<circle cx="395" cy="163" r="4" fill="#0f2035" stroke="#2a4560" stroke-width="1.2"/>
+<circle cx="407" cy="163" r="4" fill="#ef4444" opacity="0.5"/>
+<rect x="416" y="159" width="10" height="8" fill="#0a1628" rx="1" stroke="#2a4560" stroke-width="1"/>
+<!-- Label -->
+<text x="403" y="93" fill="#4adbc8" font-size="6" text-anchor="middle" font-weight="bold">증 열 기</text>
+<text x="403" y="100" fill="rgba(255,255,255,0.3)" font-size="4.5" text-anchor="middle">Steamer  102°C</text>
+
+<!-- ── WASH TUB ── -->
+<rect x="444" y="110" width="54" height="58" fill="url(#tub_g)" rx="4" stroke="#1e3a58" stroke-width="2"/>
+<!-- Water surface -->
+<ellipse cx="471" cy="118" rx="22" ry="5" fill="rgba(40,120,180,0.35)" stroke="rgba(60,160,220,0.4)" stroke-width="1"/>
+<!-- Water body -->
+<rect x="448" y="118" width="46" height="46" fill="rgba(20,80,140,0.25)"/>
+<ellipse cx="471" cy="164" rx="22" ry="5" fill="rgba(20,60,120,0.4)"/>
+<!-- Water ripple lines -->
+<line x1="452" y1="128" x2="490" y2="128" stroke="rgba(80,160,220,0.3)" stroke-width="1"/>
+<line x1="450" y1="138" x2="492" y2="138" stroke="rgba(80,160,220,0.25)" stroke-width="1"/>
+<line x1="452" y1="148" x2="490" y2="148" stroke="rgba(80,160,220,0.25)" stroke-width="1"/>
+<!-- Fabric in water -->
+<path d="M452,125 Q462,122 471,125 Q480,128 490,125 L490,145 Q480,142 471,145 Q462,148 452,145 Z" fill="rgba(200,150,40,0.3)" stroke="rgba(200,150,40,0.4)" stroke-width="1"/>
+<!-- Wash faucet -->
+<rect x="480" y="105" width="4" height="14" fill="#3a5868" rx="1"/>
+<rect x="477" y="118" width="10" height="4" fill="#3a5868" rx="1" transform="rotate(-20,477,118)"/>
+<!-- Water drip -->
+<circle cx="476" cy="122" r="1.5" fill="rgba(80,160,220,0.7)"/>
+<circle cx="476" cy="127" r="1" fill="rgba(80,160,220,0.5)"/>
+<!-- Label -->
+<text x="471" y="105" fill="#4adbc8" font-size="6" text-anchor="middle" font-weight="bold">수세터브</text>
+<text x="471" y="112" fill="rgba(255,255,255,0.3)" font-size="4.5" text-anchor="middle">Wash Tub</text>
+
+<!-- ── MINI STENTER ── -->
+<!-- Stenter frame -->
+<rect x="298" y="195" width="270" height="68" fill="#0f2035" rx="5" stroke="#2a4560" stroke-width="2"/>
+<text x="433" y="210" fill="#4adbc8" font-size="6.5" text-anchor="middle" font-weight="bold" filter="url(#g07)">MINI STENTER</text>
+<!-- Top rail -->
+<rect x="304" y="215" width="258" height="7" fill="#2a4a60" rx="2" stroke="#3a5a70" stroke-width="1"/>
+<!-- Bottom rail -->
+<rect x="304" y="248" width="258" height="7" fill="#2a4a60" rx="2" stroke="#3a5a70" stroke-width="1"/>
+<!-- Pins / clips on top rail -->
+<rect x="310" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="324" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="338" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="352" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="366" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="380" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="394" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="408" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="422" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="436" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="450" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="464" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="478" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="492" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="506" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="520" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="548" y="212" width="4" height="6" fill="#4a7888" rx="1"/>
+<!-- Bottom pins -->
+<rect x="310" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="324" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="338" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="352" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="366" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="380" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="394" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="408" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="422" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="436" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="450" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="464" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="478" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="492" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="506" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="520" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<rect x="548" y="252" width="4" height="6" fill="#4a7888" rx="1"/>
+<!-- Fabric stretched through stenter (printed result visible) -->
+<rect x="304" y="222" width="258" height="26" fill="rgba(30,55,75,0.8)" rx="1"/>
+<!-- Printed stripes on fabric -->
+<rect x="308" y="225" width="250" height="6"  fill="rgba(200,150,40,0.7)" rx="1"/>
+<rect x="308" y="234" width="250" height="5"  fill="rgba(180,130,30,0.55)" rx="1"/>
+<rect x="308" y="241" width="250" height="4"  fill="rgba(200,150,40,0.45)" rx="1"/>
+<!-- Tension lines -->
+<line x1="304" y1="222" x2="304" y2="248" stroke="#3a6878" stroke-width="1.5"/>
+<line x1="562" y1="222" x2="562" y2="248" stroke="#3a6878" stroke-width="1.5"/>
+<!-- Heat elements visible through fabric edge -->
+<rect x="304" y="220" width="258" height="2" fill="rgba(255,100,50,0.2)"/>
+<!-- Temperature & speed display -->
+<rect x="304" y="270" width="90" height="14" fill="#0a1628" rx="2" stroke="#1a3050" stroke-width="1"/>
+<text x="349" y="280" fill="#f59e0b" font-size="6.5" text-anchor="middle" font-weight="bold" filter="url(#g07b)">160°C · 2 m/min</text>
+<!-- Color fastness result chips -->
+<rect x="400" y="270" width="14" height="11" fill="rgba(200,150,40,0.85)" rx="1" stroke="#d4aa50" stroke-width="1"/>
+<rect x="417" y="270" width="14" height="11" fill="rgba(190,140,35,0.8)" rx="1" stroke="#d4aa50" stroke-width="1"/>
+<rect x="434" y="270" width="14" height="11" fill="rgba(180,130,30,0.75)" rx="1" stroke="#c4a040" stroke-width="1"/>
+<rect x="451" y="270" width="14" height="11" fill="rgba(200,150,40,0.85)" rx="1" stroke="#d4aa50" stroke-width="1"/>
+<text x="395" y="266" fill="rgba(255,255,255,0.4)" font-size="5" text-anchor="start">COLOR</text>
+<text x="395" y="271" fill="rgba(255,255,255,0.3)" font-size="4.5" text-anchor="start">CHIPS</text>
+<!-- PASS badge -->
+<rect x="472" y="268" width="88" height="16" fill="rgba(34,197,94,0.15)" rx="3" stroke="rgba(34,197,94,0.4)" stroke-width="1.2"/>
+<text x="516" y="279" fill="#22c55e" font-size="7" text-anchor="middle" font-weight="bold" filter="url(#g07b)">PRINT PASS ✓</text>
+
+<!-- Flow arrows between print test equipment (right zone) -->
+<text x="369" y="138" fill="#f0b848" font-size="9" text-anchor="middle">→</text>
+<text x="440" y="138" fill="#f0b848" font-size="9" text-anchor="middle">→</text>
+<text x="433" y="188" fill="#f0b848" font-size="9" text-anchor="middle">↓</text>
+<text x="354" y="188" fill="rgba(255,255,255,0.3)" font-size="5" text-anchor="middle">날염</text>
+<text x="403" y="188" fill="rgba(255,255,255,0.3)" font-size="5" text-anchor="middle">증열</text>
+<text x="471" y="188" fill="rgba(255,255,255,0.3)" font-size="5" text-anchor="middle">수세</text>
+
+<!-- ============================================================ -->
+<!-- BOTTOM TITLE                                                  -->
+<!-- ============================================================ -->
+<text x="290" y="302" fill="#4adbc8" font-size="9" text-anchor="middle" font-weight="bold" letter-spacing="1">QUALITY CONTROL · 물성테스트 &amp; 날염테스트</text>
+<text x="290" y="315" fill="rgba(255,255,255,0.35)" font-size="6.5" text-anchor="middle">점도·pH·밀도·유변학 물성검사 &amp; 핸드날염 → 증열 → 수세 → 미니스텐터 날염검사</text>
+</svg>

@@ -1,0 +1,201 @@
+<svg viewBox="0 0 520 310" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg03" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0a1628"/><stop offset="100%" stop-color="#0d1f38"/></linearGradient>
+  <linearGradient id="silo_body" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3a6070"/><stop offset="40%" stop-color="#5a8898"/><stop offset="100%" stop-color="#2a5060"/></linearGradient>
+  <linearGradient id="silo_top" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4a7888"/><stop offset="100%" stop-color="#2a5060"/></linearGradient>
+  <linearGradient id="hopper03" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5a7888"/><stop offset="100%" stop-color="#2a4050"/></linearGradient>
+  <linearGradient id="pipe03" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4a6878"/><stop offset="100%" stop-color="#2a4860"/></linearGradient>
+  <linearGradient id="mixer_body" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2a5060"/><stop offset="50%" stop-color="#3a6878"/><stop offset="100%" stop-color="#1e3a50"/></linearGradient>
+  <filter id="glow03"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="glow03b"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+
+<!-- Background -->
+<rect width="520" height="310" fill="url(#bg03)"/>
+<!-- Floor -->
+<rect x="0" y="250" width="520" height="60" fill="#0d1f30"/>
+<rect x="0" y="248" width="520" height="4" fill="#1e3a50"/>
+<!-- Floor grid -->
+<line x1="0" y1="265" x2="520" y2="265" stroke="#162840" stroke-width="0.8"/>
+<line x1="0" y1="285" x2="520" y2="285" stroke="#162840" stroke-width="0.5"/>
+<line x1="80"  y1="250" x2="80"  y2="310" stroke="#162840" stroke-width="0.6"/>
+<line x1="160" y1="250" x2="160" y2="310" stroke="#162840" stroke-width="0.6"/>
+<line x1="240" y1="250" x2="240" y2="310" stroke="#162840" stroke-width="0.6"/>
+<line x1="320" y1="250" x2="320" y2="310" stroke="#162840" stroke-width="0.6"/>
+<line x1="400" y1="250" x2="400" y2="310" stroke="#162840" stroke-width="0.6"/>
+<line x1="480" y1="250" x2="480" y2="310" stroke="#162840" stroke-width="0.6"/>
+
+<!-- Steel platform/catwalk -->
+<rect x="0" y="118" width="520" height="10" fill="#1e3a50" stroke="#2a4a60" stroke-width="1"/>
+<rect x="0" y="115" width="520" height="5" fill="#2a4a60"/>
+<!-- Platform railings -->
+<line x1="0" y1="95" x2="520" y2="95" stroke="#3a5878" stroke-width="1.5"/>
+<line x1="0" y1="108" x2="520" y2="108" stroke="#2a4560" stroke-width="1"/>
+<line x1="30" y1="95" x2="30" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+<line x1="80" y1="95" x2="80" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+<line x1="130" y1="95" x2="130" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+<line x1="180" y1="95" x2="180" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+<line x1="230" y1="95" x2="230" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+<line x1="280" y1="95" x2="280" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+<line x1="330" y1="95" x2="330" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+<line x1="380" y1="95" x2="380" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+<line x1="430" y1="95" x2="430" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+<line x1="490" y1="95" x2="490" y2="128" stroke="#2a4560" stroke-width="1.5"/>
+
+<!-- ═══ SILO 1 ═══ -->
+<ellipse cx="68" cy="30" rx="40" ry="10" fill="#3a5868"/>
+<ellipse cx="68" cy="22" rx="34" ry="8" fill="url(#silo_top)"/>
+<rect x="28" y="22" width="80" height="105" fill="url(#silo_body)" rx="3"/>
+<ellipse cx="68" cy="127" rx="40" ry="10" fill="#2a4a5a"/>
+<!-- Silo stripes/ribs -->
+<line x1="38" y1="22" x2="38" y2="127" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="52" y1="20" x2="52" y2="128" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="68" y1="19" x2="68" y2="128" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="84" y1="20" x2="84" y2="128" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="98" y1="22" x2="98" y2="127" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<!-- Horizontal rings -->
+<ellipse cx="68" cy="50" rx="40" ry="5" fill="none" stroke="#3a6878" stroke-width="2"/>
+<ellipse cx="68" cy="80" rx="40" ry="5" fill="none" stroke="#3a6878" stroke-width="2"/>
+<ellipse cx="68" cy="110" rx="40" ry="5" fill="none" stroke="#3a6878" stroke-width="2"/>
+<!-- Vent/inlet on top -->
+<rect x="60" y="8" width="16" height="16" fill="#2a4050" rx="2" stroke="#4a7080" stroke-width="1.5"/>
+<line x1="68" y1="0" x2="68" y2="10" stroke="#4a7080" stroke-width="2"/>
+<!-- Level indicator -->
+<rect x="103" y="35" width="8" height="82" fill="#0a1628" rx="2" stroke="#2a4560" stroke-width="1"/>
+<rect x="104" y="75" width="6" height="42" fill="#4adbc8" rx="1" opacity="0.7"/>
+<text x="114" y="82" fill="#4adbc8" font-size="5.5" filter="url(#glow03b)">80%</text>
+<!-- Silo label -->
+<text x="68" y="68" fill="rgba(255,255,255,0.6)" font-size="7.5" text-anchor="middle" font-weight="bold">Main</text>
+<text x="68" y="79" fill="rgba(255,255,255,0.4)" font-size="5.5" text-anchor="middle">#1</text>
+<!-- Cone bottom -->
+<polygon points="28,127 108,127 83,155 53,155" fill="#2a4a5a" stroke="#2a4a5a" stroke-width="1"/>
+<!-- Gate valve -->
+<rect x="57" y="153" width="22" height="10" fill="#3a7080" rx="2" stroke="#4a8090" stroke-width="1.5"/>
+<circle cx="68" cy="158" r="3" fill="#4adbc8" opacity="0.8"/>
+<!-- Feed pipe down -->
+<rect x="63" y="163" width="10" height="88" fill="url(#pipe03)" rx="2"/>
+<!-- Powder particles -->
+<circle cx="66" cy="190" r="1.5" fill="rgba(200,180,140,0.7)"/>
+<circle cx="70" cy="200" r="1" fill="rgba(200,180,140,0.6)"/>
+<circle cx="67" cy="215" r="1.5" fill="rgba(200,180,140,0.6)"/>
+<circle cx="71" cy="230" r="1" fill="rgba(200,180,140,0.5)"/>
+
+<!-- ═══ SILO 2 ═══ -->
+<ellipse cx="192" cy="30" rx="40" ry="10" fill="#3a5868"/>
+<ellipse cx="192" cy="22" rx="34" ry="8" fill="url(#silo_top)"/>
+<rect x="152" y="22" width="80" height="105" fill="url(#silo_body)" rx="3"/>
+<ellipse cx="192" cy="127" rx="40" ry="10" fill="#2a4a5a"/>
+<line x1="162" y1="22" x2="162" y2="127" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="178" y1="20" x2="178" y2="128" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="192" y1="19" x2="192" y2="128" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="208" y1="20" x2="208" y2="128" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="222" y1="22" x2="222" y2="127" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<ellipse cx="192" cy="55" rx="40" ry="5" fill="none" stroke="#3a6878" stroke-width="2"/>
+<ellipse cx="192" cy="88" rx="40" ry="5" fill="none" stroke="#3a6878" stroke-width="2"/>
+<ellipse cx="192" cy="115" rx="40" ry="5" fill="none" stroke="#3a6878" stroke-width="2"/>
+<rect x="184" y="8" width="16" height="16" fill="#2a4050" rx="2" stroke="#4a7080" stroke-width="1.5"/>
+<!-- Level indicator (different level) -->
+<rect x="227" y="35" width="8" height="82" fill="#0a1628" rx="2" stroke="#2a4560" stroke-width="1"/>
+<rect x="228" y="60" width="6" height="57" fill="#f59e0b" rx="1" opacity="0.7"/>
+<text x="238" y="67" fill="#f59e0b" font-size="5.5">65%</text>
+<text x="192" y="68" fill="rgba(255,255,255,0.6)" font-size="7.5" text-anchor="middle" font-weight="bold">Main</text>
+<text x="192" y="79" fill="rgba(255,255,255,0.4)" font-size="5.5" text-anchor="middle">#2</text>
+<polygon points="152,127 232,127 207,155 177,155" fill="#2a4a5a"/>
+<rect x="181" y="153" width="22" height="10" fill="#3a7080" rx="2" stroke="#4a8090" stroke-width="1.5"/>
+<circle cx="192" cy="158" r="3" fill="#f59e0b" opacity="0.8"/>
+<rect x="187" y="163" width="10" height="88" fill="url(#pipe03)" rx="2"/>
+<circle cx="190" cy="195" r="1.5" fill="rgba(200,180,140,0.7)"/>
+<circle cx="194" cy="210" r="1" fill="rgba(200,180,140,0.6)"/>
+<circle cx="189" cy="225" r="1.5" fill="rgba(200,180,140,0.5)"/>
+
+<!-- ═══ SILO 3 ═══ -->
+<ellipse cx="320" cy="30" rx="40" ry="10" fill="#3a5868"/>
+<ellipse cx="320" cy="22" rx="34" ry="8" fill="url(#silo_top)"/>
+<rect x="280" y="22" width="80" height="105" fill="url(#silo_body)" rx="3"/>
+<ellipse cx="320" cy="127" rx="40" ry="10" fill="#2a4a5a"/>
+<line x1="290" y1="22" x2="290" y2="127" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="306" y1="20" x2="306" y2="128" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="320" y1="19" x2="320" y2="128" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="336" y1="20" x2="336" y2="128" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<line x1="350" y1="22" x2="350" y2="127" stroke="#2a5060" stroke-width="1.5" opacity="0.5"/>
+<ellipse cx="320" cy="48" rx="40" ry="5" fill="none" stroke="#3a6878" stroke-width="2"/>
+<ellipse cx="320" cy="78" rx="40" ry="5" fill="none" stroke="#3a6878" stroke-width="2"/>
+<ellipse cx="320" cy="112" rx="40" ry="5" fill="none" stroke="#3a6878" stroke-width="2"/>
+<rect x="312" y="8" width="16" height="16" fill="#2a4050" rx="2" stroke="#4a7080" stroke-width="1.5"/>
+<rect x="355" y="35" width="8" height="82" fill="#0a1628" rx="2" stroke="#2a4560" stroke-width="1"/>
+<rect x="356" y="46" width="6" height="71" fill="#22c55e" rx="1" opacity="0.7"/>
+<text x="366" y="53" fill="#22c55e" font-size="5.5">92%</text>
+<text x="320" y="68" fill="rgba(255,255,255,0.6)" font-size="7.5" text-anchor="middle" font-weight="bold">Main</text>
+<text x="320" y="79" fill="rgba(255,255,255,0.4)" font-size="5.5" text-anchor="middle">#3</text>
+<polygon points="280,127 360,127 335,155 305,155" fill="#2a4a5a"/>
+<rect x="309" y="153" width="22" height="10" fill="#3a7080" rx="2" stroke="#4a8090" stroke-width="1.5"/>
+<circle cx="320" cy="158" r="3" fill="#22c55e" opacity="0.8"/>
+<rect x="315" y="163" width="10" height="88" fill="url(#pipe03)" rx="2"/>
+<circle cx="318" cy="185" r="1.5" fill="rgba(200,180,140,0.7)"/>
+<circle cx="322" cy="200" r="1" fill="rgba(200,180,140,0.6)"/>
+<circle cx="317" cy="220" r="1.5" fill="rgba(200,180,140,0.5)"/>
+
+<!-- ═══ SILO 4 (smaller additive) ═══ -->
+<ellipse cx="435" cy="45" rx="30" ry="8" fill="#3a5060"/>
+<ellipse cx="435" cy="38" rx="25" ry="6" fill="#3a6070"/>
+<rect x="410" y="38" width="50" height="75" fill="url(#silo_body)" rx="2"/>
+<ellipse cx="435" cy="113" rx="30" ry="8" fill="#2a4050"/>
+<line x1="420" y1="38" x2="420" y2="113" stroke="#2a5060" stroke-width="1" opacity="0.4"/>
+<line x1="435" y1="36" x2="435" y2="114" stroke="#2a5060" stroke-width="1" opacity="0.4"/>
+<line x1="450" y1="38" x2="450" y2="113" stroke="#2a5060" stroke-width="1" opacity="0.4"/>
+<ellipse cx="435" cy="65" rx="30" ry="4" fill="none" stroke="#3a6070" stroke-width="1.5"/>
+<ellipse cx="435" cy="90" rx="30" ry="4" fill="none" stroke="#3a6070" stroke-width="1.5"/>
+<rect x="460" y="43" width="6" height="62" fill="#0a1628" rx="2" stroke="#2a4560" stroke-width="1"/>
+<rect x="461" y="67" width="4" height="38" fill="#ef4444" rx="1" opacity="0.7"/>
+<text x="469" y="74" fill="#ef4444" font-size="5">38%</text>
+<text x="435" y="68" fill="rgba(255,255,255,0.6)" font-size="6.5" text-anchor="middle" font-weight="bold">Sub</text>
+<text x="435" y="78" fill="rgba(255,255,255,0.4)" font-size="5" text-anchor="middle">#1</text>
+<polygon points="410,113 460,113 447,135 423,135" fill="#2a4050"/>
+<rect x="424" y="133" width="22" height="8" fill="#3a6070" rx="2" stroke="#4a7080" stroke-width="1.2"/>
+<circle cx="435" cy="137" r="2.5" fill="#ef4444" opacity="0.8"/>
+<rect x="430" y="141" width="10" height="110" fill="url(#pipe03)" rx="2"/>
+<circle cx="433" cy="180" r="1" fill="rgba(200,180,140,0.6)"/>
+<circle cx="437" cy="200" r="1" fill="rgba(200,180,140,0.5)"/>
+<circle cx="432" cy="220" r="1" fill="rgba(200,180,140,0.4)"/>
+
+<!-- ═══ MAIN FEED SCREW CONVEYOR (horizontal bottom) ═══ -->
+<rect x="40" y="243" width="440" height="14" fill="#1e3a50" rx="4" stroke="#2a4a60" stroke-width="2"/>
+<!-- Screw flights -->
+<path d="M50,250 Q60,243 70,250 Q80,257 90,250 Q100,243 110,250 Q120,257 130,250 Q140,243 150,250 Q160,257 170,250 Q180,243 190,250 Q200,257 210,250 Q220,243 230,250 Q240,257 250,250 Q260,243 270,250 Q280,257 290,250 Q300,243 310,250 Q320,257 330,250 Q340,243 350,250 Q360,257 370,250 Q380,243 390,250 Q400,257 410,250 Q420,243 430,250 Q440,257 450,250 Q460,243 470,250" stroke="#3a6878" stroke-width="2" fill="none"/>
+<!-- Drive motor -->
+<rect x="15" y="238" width="28" height="22" fill="#0f2035" rx="3" stroke="#2a4560" stroke-width="1.5"/>
+<circle cx="29" cy="249" r="7" fill="#0a1628" stroke="#4adbc8" stroke-width="1.5"/>
+<circle cx="29" cy="249" r="3" fill="#4adbc8" opacity="0.7"/>
+<!-- Motion arrow -->
+<path d="M50,237 L460,237" stroke="#4adbc8" stroke-width="0.8" stroke-dasharray="6,4" opacity="0.3"/>
+<polygon points="460,237 455,234 455,240" fill="#4adbc8" opacity="0.3"/>
+
+<!-- ═══ MIXING DRUM (output, right) ═══ -->
+<!-- Central collection funnel -->
+<polygon points="63,251 187,251 197,251 197,251 440,251 450,251 340,265 180,265" fill="#1a3848" stroke="#2a4858" stroke-width="1.5"/>
+<!-- Down to mixer -->
+<rect x="246" y="263" width="28" height="30" fill="#1e3a50" rx="2" stroke="#2a4a60" stroke-width="1.5"/>
+<text x="260" y="283" fill="#4adbc8" font-size="6" text-anchor="middle" filter="url(#glow03b)">↓</text>
+
+<!-- ── FLOW CONTROL PLC PANEL ── -->
+<rect x="2" y="155" width="38" height="80" fill="#0f2035" rx="4" stroke="#1e3a50" stroke-width="1.5"/>
+<rect x="5" y="158" width="32" height="18" fill="#0a1628" rx="2"/>
+<text x="21" y="165" fill="#4adbc8" font-size="4.5" text-anchor="middle" filter="url(#glow03)">AUTO</text>
+<text x="21" y="173" fill="#4adbc8" font-size="4.5" text-anchor="middle">FEED</text>
+<!-- Status lights -->
+<circle cx="11" cy="185" r="3.5" fill="#22c55e" opacity="0.9" filter="url(#glow03b)"/>
+<circle cx="21" cy="185" r="3.5" fill="#22c55e" opacity="0.9"/>
+<circle cx="31" cy="185" r="3.5" fill="#22c55e" opacity="0.7"/>
+<circle cx="11" cy="195" r="3.5" fill="#22c55e" opacity="0.9"/>
+<circle cx="21" cy="195" r="3.5" fill="#f59e0b" opacity="0.8"/>
+<circle cx="31" cy="195" r="3.5" fill="#22c55e" opacity="0.9"/>
+<!-- Progress bar -->
+<rect x="5" y="204" width="32" height="5" fill="#1a3050" rx="2"/>
+<rect x="5" y="204" width="24" height="5" fill="#4adbc8" rx="2" opacity="0.7"/>
+<text x="21" y="218" fill="rgba(255,255,255,0.4)" font-size="4" text-anchor="middle">PLC AUTO</text>
+<text x="21" y="226" fill="rgba(255,255,255,0.4)" font-size="4" text-anchor="middle">DOSING</text>
+
+<!-- Labels -->
+<text x="260" y="295" fill="#4adbc8" font-size="9" text-anchor="middle" font-weight="bold" letter-spacing="1">4-SILO AUTO DOSING SYSTEM</text>
+<text x="260" y="308" fill="rgba(255,255,255,0.35)" font-size="6.5" text-anchor="middle">다사일로 자동 정량 투입 · PLC 제어 · 스크류 이송</text>
+</svg>

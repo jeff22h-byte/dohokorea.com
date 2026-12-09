@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="80" height="96">
+  <!-- Green hexagon -->
+  <polygon points="100,10 185,55 185,145 100,190 15,145 15,55" fill="#4CAF50" stroke="none"/>
+  <!-- White inner hexagon outline -->
+  <polygon points="100,30 168,68 168,132 100,170 32,132 32,68" fill="none" stroke="white" stroke-width="2.5"/>
+  <!-- ECO text -->
+  <text x="100" y="85" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="28" fill="white">ECO</text>
+  <!-- PASSPORT text -->
+  <text x="100" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="14" fill="white" letter-spacing="1">PASSPORT</text>
+  <!-- by OEKO-TEX text -->
+  <text x="100" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.85)">by OEKO-TEX®</text>
+  <!-- Bottom label -->
+  <rect x="15" y="198" width="170" height="32" rx="4" fill="#2E7D32"/>
+  <text x="100" y="219" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="11" fill="white" letter-spacing="0.5">OEKO-TEX®</text>
+</svg>

@@ -1,0 +1,129 @@
+<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="monospace">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0a1628"/><stop offset="100%" stop-color="#0d1f38"/></linearGradient>
+    <linearGradient id="pallet" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8B6914"/><stop offset="100%" stop-color="#5a4410"/></linearGradient>
+    <linearGradient id="bag6" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c8963e"/><stop offset="100%" stop-color="#a07030"/></linearGradient>
+    <linearGradient id="robot_arm" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3a5a6a"/><stop offset="100%" stop-color="#1e3448"/></linearGradient>
+    <filter id="glow6"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="shadow6"><feDropShadow dx="2" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.5"/></filter>
+  </defs>
+  <rect width="480" height="300" fill="url(#bg6)"/>
+  <!-- Floor -->
+  <rect x="0" y="250" width="480" height="50" fill="#0d1f38"/>
+  <rect x="0" y="248" width="480" height="4" fill="#1a3050"/>
+  <!-- Safety fence -->
+  <line x1="20" y1="80" x2="20" y2="252" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6,4"/>
+  <line x1="460" y1="80" x2="460" y2="252" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="30" y="96" fill="#f59e0b" font-size="7" transform="rotate(-90,30,96)">SAFETY ZONE</text>
+
+  <!-- ── INCOMING CONVEYOR (left) ── -->
+  <rect x="25" y="196" width="120" height="18" fill="#2a4060" rx="3" stroke="#3a5070" stroke-width="1.5"/>
+  <circle cx="30" cy="205" r="9" fill="#1a2f40" stroke="#3a5060" stroke-width="1.5"/>
+  <circle cx="30" cy="205" r="4" fill="#4adbc8" opacity="0.5"/>
+  <circle cx="140" cy="205" r="9" fill="#1a2f40" stroke="#3a5060" stroke-width="1.5"/>
+  <!-- Conveyor lines -->
+  <line x1="50"  y1="196" x2="50"  y2="214" stroke="#3a5060" stroke-width="1"/>
+  <line x1="75"  y1="196" x2="75"  y2="214" stroke="#3a5060" stroke-width="1"/>
+  <line x1="100" y1="196" x2="100" y2="214" stroke="#3a5060" stroke-width="1"/>
+  <line x1="125" y1="196" x2="125" y2="214" stroke="#3a5060" stroke-width="1"/>
+  <!-- Bag on conveyor -->
+  <rect x="55" y="178" width="46" height="20" fill="url(#bag6)" rx="3" stroke="#d4a040" stroke-width="1.5"/>
+  <rect x="55" y="178" width="46" height="5" fill="#a07030" rx="2"/>
+  <text x="78" y="191" fill="white" font-size="5" text-anchor="middle">HANATEX</text>
+  <text x="78" y="219" fill="rgba(255,255,255,0.4)" font-size="6" text-anchor="middle">INPUT CONV.</text>
+  <!-- Arrow to robot -->
+  <path d="M148,188 L162,188" stroke="#4adbc8" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="162,188 157,184 157,192" fill="#4adbc8"/>
+
+  <!-- ── ROBOT BASE (center) ── -->
+  <ellipse cx="240" cy="248" rx="55" ry="12" fill="#0f2035" stroke="#2a4560" stroke-width="2"/>
+  <rect x="215" y="220" width="50" height="30" fill="#162840" rx="4" stroke="#2a4560" stroke-width="2"/>
+  <!-- Rotation ring -->
+  <ellipse cx="240" cy="220" rx="32" ry="8" fill="none" stroke="#4adbc8" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.7"/>
+  
+  <!-- ── ROBOT ARM 1 (main lower) ── -->
+  <rect x="234" y="160" width="12" height="62" fill="url(#robot_arm)" rx="4" stroke="#4a6878" stroke-width="1.5"/>
+  <!-- Joint 1 -->
+  <circle cx="240" cy="162" r="10" fill="#1a3448" stroke="#4adbc8" stroke-width="2" filter="url(#glow6)"/>
+  <circle cx="240" cy="162" r="4" fill="#4adbc8" opacity="0.8"/>
+  
+  <!-- ── ROBOT ARM 2 (angled upper) ── -->
+  <rect x="234" y="100" width="10" height="64" fill="url(#robot_arm)" rx="4" stroke="#4a6878" stroke-width="1.5" transform="rotate(-30,240,160)"/>
+  <!-- Joint 2 -->
+  <circle cx="240" cy="102" r="9" fill="#1a3448" stroke="#4adbc8" stroke-width="2" filter="url(#glow6)"/>
+  <circle cx="240" cy="102" r="3.5" fill="#4adbc8" opacity="0.8"/>
+  
+  <!-- ── ROBOT ARM 3 (reach out) ── -->
+  <rect x="216" y="96" width="70" height="10" fill="url(#robot_arm)" rx="4" stroke="#4a6878" stroke-width="1.5"/>
+  <!-- Joint 3 -->
+  <circle cx="218" cy="101" r="8" fill="#1a3448" stroke="#4adbc8" stroke-width="2"/>
+  <circle cx="218" cy="101" r="3" fill="#4adbc8" opacity="0.8"/>
+  
+  <!-- ── END EFFECTOR / GRIPPER ── -->
+  <rect x="172" y="88" width="46" height="28" fill="#0f2035" rx="4" stroke="#4adbc8" stroke-width="2"/>
+  <!-- Suction cups / gripper fingers -->
+  <circle cx="183" cy="116" r="5" fill="#4adbc8" opacity="0.7" stroke="#2a8888" stroke-width="1"/>
+  <circle cx="195" cy="116" r="5" fill="#4adbc8" opacity="0.7" stroke="#2a8888" stroke-width="1"/>
+  <circle cx="207" cy="116" r="5" fill="#4adbc8" opacity="0.7" stroke="#2a8888" stroke-width="1"/>
+  <rect x="175" y="94" width="32" height="12" fill="#162840" rx="2"/>
+  <!-- Vacuum lines -->
+  <line x1="183" y1="116" x2="183" y2="106" stroke="#4adbc8" stroke-width="1.5" opacity="0.6"/>
+  <line x1="195" y1="116" x2="195" y2="106" stroke="#4adbc8" stroke-width="1.5" opacity="0.6"/>
+  <line x1="207" y1="116" x2="207" y2="106" stroke="#4adbc8" stroke-width="1.5" opacity="0.6"/>
+  <!-- Bag being gripped -->
+  <rect x="166" y="116" width="56" height="22" fill="url(#bag6)" rx="3" stroke="#d4a040" stroke-width="1.5" opacity="0.9"/>
+  <rect x="166" y="116" width="56" height="5" fill="#a07030" rx="2" opacity="0.9"/>
+  <text x="194" y="130" fill="white" font-size="6" text-anchor="middle">HANATEX</text>
+
+  <!-- ── PALLET (right) ── -->
+  <!-- Pallet board -->
+  <rect x="305" y="228" width="130" height="14" fill="url(#pallet)" rx="2"/>
+  <rect x="310" y="220" width="16" height="10" fill="#5a4410"/>
+  <rect x="340" y="220" width="16" height="10" fill="#5a4410"/>
+  <rect x="370" y="220" width="16" height="10" fill="#5a4410"/>
+  <rect x="400" y="220" width="16" height="10" fill="#5a4410"/>
+  <!-- Bottom board -->
+  <rect x="305" y="238" width="130" height="6" fill="#4a3010" rx="1"/>
+  
+  <!-- Stacked bags on pallet - 3 rows -->
+  <!-- Row 1 (bottom) -->
+  <rect x="308" y="198" width="42" height="18" fill="url(#bag6)" rx="2" stroke="#d4a040" stroke-width="1"/>
+  <rect x="353" y="198" width="42" height="18" fill="url(#bag6)" rx="2" stroke="#d4a040" stroke-width="1"/>
+  <rect x="393" y="198" width="42" height="18" fill="url(#bag6)" rx="2" stroke="#d4a040" stroke-width="1"/>
+  <!-- Row 2 -->
+  <rect x="308" y="178" width="42" height="18" fill="url(#bag6)" rx="2" stroke="#d4a040" stroke-width="1" opacity="0.9"/>
+  <rect x="353" y="178" width="42" height="18" fill="url(#bag6)" rx="2" stroke="#d4a040" stroke-width="1" opacity="0.9"/>
+  <rect x="393" y="178" width="42" height="18" fill="url(#bag6)" rx="2" stroke="#d4a040" stroke-width="1" opacity="0.9"/>
+  <!-- Row 3 (partial / being built) -->
+  <rect x="308" y="158" width="42" height="18" fill="url(#bag6)" rx="2" stroke="#d4a040" stroke-width="1" opacity="0.8"/>
+  <rect x="353" y="158" width="42" height="18" fill="url(#bag6)" rx="2" stroke="#d4a040" stroke-width="1" opacity="0.6"/>
+  <!-- Empty slot (next bag position) - dashed -->
+  <rect x="393" y="158" width="42" height="18" fill="none" rx="2" stroke="#4adbc8" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.7"/>
+  <!-- Labels on bags -->
+  <text x="329" y="210" fill="white" font-size="5" text-anchor="middle">25KG</text>
+  <text x="374" y="210" fill="white" font-size="5" text-anchor="middle">25KG</text>
+
+  <!-- Wrap straps on stack -->
+  <rect x="304" y="190" width="130" height="2" fill="rgba(100,200,200,0.5)"/>
+  <rect x="304" y="205" width="130" height="2" fill="rgba(100,200,200,0.5)"/>
+
+  <!-- Control cabinet -->
+  <rect x="28" y="100" width="38" height="70" fill="#0f2035" rx="4" stroke="#2a4560" stroke-width="2"/>
+  <rect x="32" y="106" width="30" height="18" fill="#0a1628" rx="2" stroke="#1a3050" stroke-width="1"/>
+  <text x="47" y="118" fill="#4adbc8" font-size="5.5" text-anchor="middle" filter="url(#glow6)">ONLINE</text>
+  <text x="47" y="126" fill="#4adbc8" font-size="5" text-anchor="middle">READY</text>
+  <circle cx="37" cy="132" r="4" fill="#22c55e" opacity="0.9"/>
+  <circle cx="47" cy="132" r="4" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="57" cy="132" r="4" fill="#ef4444" opacity="0.5"/>
+  <rect x="32" y="142" width="30" height="8" fill="#1a3050" rx="2"/>
+  <rect x="32" y="142" width="20" height="8" fill="#22c55e" rx="2" opacity="0.7"/>
+  <text x="47" y="162" fill="rgba(255,255,255,0.4)" font-size="5.5" text-anchor="middle">ROBOT CTRL</text>
+
+  <!-- Motion trail -->
+  <path d="M195,128 Q195,148 195,178" stroke="#4adbc8" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+
+  <!-- Labels -->
+  <text x="370" y="272" fill="rgba(255,255,255,0.35)" font-size="6" text-anchor="middle">20 BAG / PALLET (500KG)</text>
+  <text x="240" y="285" fill="#4adbc8" font-size="9" text-anchor="middle" font-weight="bold" letter-spacing="1">6-AXIS ROBOT PALLETIZER</text>
+  <text x="240" y="298" fill="rgba(255,255,255,0.35)" font-size="6.5" text-anchor="middle">로봇팔 자동 파레타이징 · 500KG/파레트</text>
+</svg>
