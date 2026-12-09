@@ -1148,6 +1148,84 @@
 </script>
 
 
+<!-- Season's greetings popup (auto-off 2027-01-01 00:00 KST) -->
+<style>
+  .xm-pop { position:fixed; inset:0; z-index:3100; display:none; align-items:center; justify-content:center; padding:16px; background:rgba(20,8,8,0.62); }
+  .xm-pop.open { display:flex; animation:ddaFade .25s ease; }
+  .xm-card { position:relative; width:100%; max-width:420px; border-radius:10px; overflow:hidden; background:#7a1220; color:#fff; box-shadow:0 24px 60px rgba(0,0,0,.45); border:1px solid rgba(229,181,78,.55); }
+  .xm-art { display:block; width:100%; height:auto; }
+  .xm-body { padding:1.2rem 1.8rem 1.3rem; text-align:center; background:linear-gradient(180deg,#7a1220,#5c0d18); }
+  .xm-title { font-family:'Lora',serif; font-size:1.65rem; line-height:1.25; color:#f3d48a; margin-bottom:.15rem; }
+  .xm-title em { font-style:italic; color:#fff; }
+  .xm-year { font-size:.7rem; font-weight:800; letter-spacing:.32em; color:#e5b54e; margin:.45rem 0 .9rem; }
+  .xm-msg { font-size:.86rem; line-height:1.65; color:rgba(255,255,255,.88); }
+  .xm-sign { margin-top:1rem; padding-top:.85rem; border-top:1px solid rgba(229,181,78,.35); font-family:'Lora',serif; font-style:italic; font-size:1rem; color:#f3d48a; }
+  .xm-sign small { display:block; margin-top:.2rem; font-family:'Montserrat',sans-serif; font-style:normal; font-size:.6rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:rgba(255,255,255,.6); }
+  .xm-foot { display:flex; justify-content:space-between; padding:.75rem 1.2rem; background:#4a0a13; }
+  .xm-foot button { background:none; border:none; color:rgba(255,255,255,.7); font-family:'Montserrat',sans-serif; font-size:.7rem; text-decoration:underline; cursor:pointer; }
+  .xm-x { position:absolute; top:10px; right:10px; width:30px; height:30px; border-radius:50%; border:none; background:rgba(0,0,0,.35); color:#fff; font-size:.85rem; cursor:pointer; z-index:2; }
+</style>
+<div class="xm-pop" id="xmPop" role="dialog" aria-modal="true" aria-labelledby="xmTitle" onclick="if(event.target===this)closeXmPop()">
+  <div class="xm-card">
+    <button class="xm-x" onclick="closeXmPop()" aria-label="Close">✕</button>
+    <svg class="xm-art" viewBox="0 0 420 190" role="img" aria-label="Christmas wreath with gold ornaments">
+      <defs>
+        <radialGradient id="xmBg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#a51d2d"/><stop offset="1" stop-color="#6e0f1c"/></radialGradient>
+        <radialGradient id="xmGold" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff1c1"/><stop offset=".45" stop-color="#e5b54e"/><stop offset="1" stop-color="#9c6b16"/></radialGradient>
+        <radialGradient id="xmRed" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#ff8a8a"/><stop offset=".5" stop-color="#d0283a"/><stop offset="1" stop-color="#7a0f1c"/></radialGradient>
+      </defs>
+      <rect width="420" height="190" fill="url(#xmBg)"/>
+      <g fill="#f3d48a" opacity=".55">
+        <circle cx="34" cy="30" r="1.6"/><circle cx="80" cy="150" r="1.2"/><circle cx="380" cy="40" r="1.6"/><circle cx="350" cy="160" r="1.2"/>
+        <circle cx="120" cy="22" r="1"/><circle cx="300" cy="20" r="1"/><circle cx="20" cy="110" r="1"/><circle cx="400" cy="120" r="1"/>
+      </g>
+      <g fill="none" stroke="#f3d48a" stroke-width="1.2" opacity=".5" stroke-linecap="round">
+        <path d="M52 62v20M42 72h20M45 65l14 14M59 65L45 79"/>
+        <path d="M368 92v16M360 100h16M362 94l12 12M374 94l-12 12"/>
+      </g>
+      <g transform="translate(210 98)">
+        <circle r="62" fill="none" stroke="#1f5a3a" stroke-width="22"/>
+        <circle r="62" fill="none" stroke="#2f7a50" stroke-width="12" stroke-dasharray="7 6"/>
+        <circle r="62" fill="none" stroke="#e5b54e" stroke-width="1.2" stroke-dasharray="2 9" opacity=".9"/>
+        <circle cx="-44" cy="-44" r="7" fill="url(#xmGold)"/><circle cx="46" cy="-42" r="7" fill="url(#xmRed)"/>
+        <circle cx="-62" cy="8" r="6" fill="url(#xmRed)"/><circle cx="62" cy="10" r="6" fill="url(#xmGold)"/>
+        <circle cx="-30" cy="56" r="6.5" fill="url(#xmGold)"/><circle cx="34" cy="54" r="6.5" fill="url(#xmRed)"/>
+        <circle cx="0" cy="-63" r="5" fill="url(#xmGold)"/>
+        <g transform="translate(0 58)">
+          <path d="M0 0c-10-12-30-12-30 0s20 10 30 0z" fill="#c9283a" stroke="#e5b54e" stroke-width="1"/>
+          <path d="M0 0c10-12 30-12 30 0s-20 10-30 0z" fill="#c9283a" stroke="#e5b54e" stroke-width="1"/>
+          <path d="M-3 2l-10 24M3 2l10 24" stroke="#c9283a" stroke-width="5" stroke-linecap="round"/>
+          <circle r="5" fill="#e5b54e"/>
+        </g>
+        <path d="M0 -26l6.5 13.2 14.5 2.1-10.5 10.3 2.5 14.4L0 7.2l-13 6.8 2.5-14.4L-21 -10.7l14.5-2.1z" fill="url(#xmGold)"/>
+      </g>
+    </svg>
+    <div class="xm-body">
+      <div class="xm-title" id="xmTitle">Merry Christmas<br><em>&amp;</em> Happy New Year</div>
+      <div class="xm-year">2027</div>
+      <p class="xm-msg">Thank you for your partnership in 2026.<br>Wishing you good health, joy and success in the year ahead.</p>
+      <div class="xm-sign">DOHO Korea<small>Efficiency · Effectiveness · Excellency</small></div>
+    </div>
+    <div class="xm-foot"><button onclick="hideXmToday()">Don't show again today</button><button onclick="closeXmPop()">Close</button></div>
+  </div>
+</div>
+<script>
+  var XM_END = new Date('2027-01-01T00:00:00+09:00').getTime();
+  function xmActive(){
+    if (Date.now() >= XM_END) return false;
+    try { if (sessionStorage.getItem('xmPopSeen')==='1' || localStorage.getItem('xmPopHideUntil')===new Date().toDateString()) return false; } catch(e) {}
+    return true;
+  }
+  function openXmPop(){ document.getElementById('xmPop').classList.add('open'); }
+  function closeXmPop(){
+    var p=document.getElementById('xmPop'); if(!p.classList.contains('open')) return;
+    p.classList.remove('open'); try{ sessionStorage.setItem('xmPopSeen','1'); }catch(e){}
+    if (typeof window.ddaAfterXm === 'function') setTimeout(window.ddaAfterXm, 400);
+  }
+  function hideXmToday(){ try{ localStorage.setItem('xmPopHideUntil', new Date().toDateString()); }catch(e){} closeXmPop(); }
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeXmPop(); });
+</script>
+
 <!-- HANATEX DDA promo popup -->
 <div class="dda-pop" id="ddaPop" role="dialog" aria-modal="true" aria-labelledby="ddaPopTitle" onclick="if(event.target===this)closeDdaPop()">
   <div class="dda-card">
@@ -1179,7 +1257,9 @@
     var q=new URLSearchParams(location.search).get('product'); if(q) prefillProduct(q);
     var seen=false, hidden=false;
     try{ seen=sessionStorage.getItem('ddaPopSeen')==='1'; hidden=localStorage.getItem('ddaPopHideUntil')===new Date().toDateString(); }catch(e){}
-    if(!seen && !hidden && !q) setTimeout(openDdaPop, 1500);
+    var showDda = !seen && !hidden && !q;
+    if (!q && typeof xmActive==='function' && xmActive()) { window.ddaAfterXm = function(){ if(showDda) openDdaPop(); }; setTimeout(openXmPop, 1200); }
+    else if (showDda) setTimeout(openDdaPop, 1500);
   })();
 </script>
 </body>
