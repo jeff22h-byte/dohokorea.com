@@ -1148,7 +1148,7 @@
 </script>
 
 
-<!-- New Year greeting popup (auto-off after 2027-01-31 KST) -->
+<!-- New Year greeting popup: denim card to 2027-01-31, Chinese card 02-01..02-12 (KST), then off -->
 <style>
   .xm-pop { position:fixed; inset:0; z-index:3100; display:none; align-items:center; justify-content:center; padding:16px; background:rgba(8,14,28,0.74); }
   .xm-pop.open { display:flex; animation:ddaFade .25s ease; }
@@ -1156,6 +1156,8 @@
   .xm-card > img { display:block; width:100%; height:auto; }
   .xm-foot { display:flex; justify-content:space-between; padding:.7rem 1.2rem; background:#17264a; }
   .xm-foot button { background:none; border:none; color:#dfe6f3; font-family:'Montserrat',sans-serif; font-size:.72rem; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+  .xm-card.cny, .xm-card.cny .xm-foot { background:#f4efe4; }
+  .xm-card.cny .xm-foot button { color:#1f3360; }
   .xm-x { position:absolute; top:10px; right:10px; width:30px; height:30px; border-radius:50%; border:1px solid rgba(255,255,255,.5); background:rgba(15,24,48,.65); color:#fff; font-size:.8rem; cursor:pointer; }
 </style>
 <div class="xm-pop" id="xmPop" role="dialog" aria-modal="true" aria-label="Happy New Year 2027 from DOHO KOREA" onclick="if(event.target===this)closeXmPop()">
@@ -1166,19 +1168,28 @@
   </div>
 </div>
 <script>
-  var XM_END = new Date('2027-02-01T00:00:00+09:00').getTime();
+  var XM_SWITCH = new Date('2027-02-01T00:00:00+09:00').getTime();
+  var XM_END = new Date('2027-02-13T00:00:00+09:00').getTime();
+  var XM_SUF = Date.now() >= XM_SWITCH ? 'Cny' : '';
+  if (XM_SUF) (function(){
+    var pop=document.getElementById('xmPop'), img=pop.querySelector('.xm-card > img');
+    pop.querySelector('.xm-card').classList.add('cny');
+    pop.setAttribute('aria-label','恭贺新禧 2027 - DOHO KOREA');
+    img.src='images/chinese-new-year-2027.webp'; img.lang='zh-CN';
+    img.alt='恭贺新禧 2027 丁未年 万事如意. 衷心感谢您一年来的信任与支持, 恭祝新春快乐、身体健康、财源广进. DOHO KOREA';
+  })();
   function xmActive(){
     if (Date.now() >= XM_END) return false;
-    try { if (sessionStorage.getItem('nyPopSeen')==='1' || localStorage.getItem('nyPopHideUntil')===new Date().toDateString()) return false; } catch(e) {}
+    try { if (sessionStorage.getItem('nyPopSeen'+XM_SUF)==='1' || localStorage.getItem('nyPopHideUntil'+XM_SUF)===new Date().toDateString()) return false; } catch(e) {}
     return true;
   }
   function openXmPop(){ document.getElementById('xmPop').classList.add('open'); }
   function closeXmPop(){
     var p=document.getElementById('xmPop'); if(!p.classList.contains('open')) return;
-    p.classList.remove('open'); try{ sessionStorage.setItem('nyPopSeen','1'); }catch(e){}
+    p.classList.remove('open'); try{ sessionStorage.setItem('nyPopSeen'+XM_SUF,'1'); }catch(e){}
     if (typeof window.ddaAfterXm === 'function') setTimeout(window.ddaAfterXm, 400);
   }
-  function hideXmToday(){ try{ localStorage.setItem('nyPopHideUntil', new Date().toDateString()); }catch(e){} closeXmPop(); }
+  function hideXmToday(){ try{ localStorage.setItem('nyPopHideUntil'+XM_SUF, new Date().toDateString()); }catch(e){} closeXmPop(); }
   document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeXmPop(); });
 </script>
 
